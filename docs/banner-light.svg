@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 280" width="1280" height="280" role="img" aria-label="Escutário: hear what is in the sound">
+  <rect width="1280" height="280" rx="18" fill="#fbf7ef"/>
+  <rect x="10" y="10" width="1260" height="260" rx="12" fill="none" stroke="#b5893a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g transform="translate(110,58)" fill="none" stroke="#1c2742" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 66 L30 110"/>
+    <path d="M50 40 L50 136"/>
+    <path d="M70 58 L70 118"/>
+    <path d="M110 30 L110 146"/>
+    <path d="M130 62 L130 114"/>
+    <path d="M150 44 L150 132"/>
+    <path d="M170 80 L170 96"/>
+    <path d="M90 14 L90 162" stroke="#b5893a" stroke-width="7"/>
+  </g>
+  <text x="340" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#1c2742" letter-spacing="1">Escutário</text>
+  <line x1="820" y1="70" x2="820" y2="210" stroke="#b5893a" stroke-width="2"/>
+  <text x="852" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#56607c">Hear what is in</text>
+  <text x="852" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#56607c">the sound.</text>
+  <text x="342" y="196" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#b5893a" letter-spacing="4">HEAR · SPLIT · MEASURE · MARK</text>
+</svg>

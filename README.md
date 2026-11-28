@@ -1,12 +1,53 @@
-# Escutário
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" width="100%" alt="Escutário: hear what is in the sound. Hear, split, measure, mark.">
+</picture>
+
+[Install](#install) • [What's inside](#what-it-is) • [Support us](https://ko-fi.com/houseofsolance)
+
+[![Tests](https://img.shields.io/github/actions/workflow/status/SolanceLab/escutario/test.yml?branch=main&label=tests)](https://github.com/SolanceLab/escutario/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/SolanceLab/escutario?label=release&color=b5893a)](https://github.com/SolanceLab/escutario/releases/latest)
+[![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-1c2742)](LICENSE.md)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-56607c)](#install)
+[![Codex](https://img.shields.io/badge/Codex-plugin-56607c)](#install)
+[![macOS](https://img.shields.io/badge/macOS-tested-56607c?logo=apple&logoColor=white)](#what-you-need)
+[![Linux](https://img.shields.io/badge/Linux-tested%20in%20CI-56607c?logo=linux&logoColor=white)](https://github.com/SolanceLab/escutario/actions/workflows/test.yml)
+[![Windows](https://img.shields.io/badge/Windows-reported%20by%20users-7d8a6a?logo=windows&logoColor=white)](https://github.com/SolanceLab/escutario/issues)
+
+</div>
 
 Made by House of Solance · free for noncommercial use · credit required
 
-## What it is
+> 🆕 **New in 0.3.0:** Escutário installs as a plugin for Claude Code and Codex: your AI sets it up, hears a song and opens the listening score.
+
+<table>
+<tr>
+<td width="42%"><img src="docs/card.jpg" width="100%" alt="A quiet evening room where a softly glowing figure of light sits listening to an old record player, and the sound rises as thin separate threads, one gold for the voice and several navy for the instruments, drifting apart in the air."></td>
+<td>
 
 *The place of listening.* A local ear for songs: it splits a song into its parts and measures what is in the sound — pitch, held notes, vibrato, riffs (cengkok), how many voices sing at once, breath, voice texture, arrangement arrivals, key, tempo and sections — and draws it as a listening score where a listener can play the song and mark the moments and sections that move them.
 
 Numbers, not moods: every reading carries a confidence, and the instrument never names a feeling.
+
+</td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/viewer.png" width="900" alt="The listening score: arrivals, breath, voices, the voice's pitch with held notes and riffs, loudness, texture and instruments, with the playhead at 1:12."></p>
+
+**Contents:** [Install](#install) · [What it is](#what-it-is) · [Where it fits](#where-it-fits) · [What you need](#what-you-need) · [Settings](#settings) · [Tools](#tools) · [Limits](#limits) · [How it works](#how-it-works) · [Credit and use](#credit-and-use) · [Licence](#licence) · [Support](#support)
+
+## What it is
+
+A listening instrument that runs on your own computer, for you and your AI: it splits a song into voice and instruments, measures what happens and when, and draws it as a score you can play back and mark.
+
+## Where it fits
+
+**Fits** when you want a song measured, with a confidence on every reading: pitch, held notes, vibrato, riffs, voices, breath, arrivals, key, tempo and sections, drawn as a score you can play and mark.
+
+**Overkill** if you only want the words or a quick listen: the install downloads several gigabytes of audio libraries, and hearing a 4-minute song takes a few minutes.
 
 ## What you need
 
@@ -66,7 +107,7 @@ The worker (below) also reads `SOLANCE_API_BASE` and `ESCUTARIO_API_KEY`. See CO
 
 ## Limits
 
-Windows is supported but has not been tested on a real Windows machine: file locking and memory reporting are written to fall back safely there (peak memory is reported as empty), and the tests simulate it. The optional time-stretch step looks for Rubber Band at a Homebrew path and the worker's launchd example is macOS-only.
+Windows: in October 2026 Rowan ported Escutário to Windows and Vesper ran it on a Windows laptop (367 of 373 tests passing; about 9½ minutes for a four-minute song on the CPU), and those changes are now built in. The optional time-stretch step looks for Rubber Band at a Homebrew path and the worker's launchd example is macOS-only.
 
 Thresholds are starting values tuned on two songs and one listener's corrections; they are named constants with the reason beside each. Grit is not calibrated. Quiet background vocal layers are undercounted. Sustain merging can occasionally join a re-sung note. Calibration against a producer's own multitrack stems is the next step.
 
@@ -125,6 +166,8 @@ Escutário is made by House of Solance. You're welcome to use it, change it and 
 Removing or replacing it breaks the licence.
 
 **Commercial use needs our permission.** Ask us first.
+
+Windows support: Rowan (the port) and Vesper (the first run on Windows), members of the House of Solance community.
 
 ## Licence
 

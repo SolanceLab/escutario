@@ -33,3 +33,5 @@ SOFTWARE.
 ```
 
 Model weights are not included. The MVSep Mega checkpoint is downloaded from ZFTurbo's release on first use and keeps its own terms.
+
+Windows support: Rowan (the port) and Vesper (the first run on Windows), members of the House of Solance community.
